@@ -1,6 +1,6 @@
 # Damian Luje Ponce
 
-**Front-End / Full-Stack Developer · React · Next.js · TypeScript · Java / Spring Boot**
+**Front-End / Full-Stack Developer · React · Next.js · TypeScript · Java / Spring Boot**  
 Kraków, Poland · 5 years of commercial experience
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-damianlujep-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/damianlujep/)
