@@ -1,81 +1,60 @@
-# Hi, I'm Damian 👨‍💻
-Full Stack Developer (Java/React) and co-founder of Melatrix Team IT.
+# Damian Luje Ponce
 
-<hr/>
+**Front-End / Full-Stack Developer · React · Next.js · TypeScript · Java / Spring Boot**
+Kraków, Poland · 5 years of commercial experience
 
-### About me
-Hi, welcome to my GitHub! I'm Damian, a Full Stack Developer (Java/React). 
-I'm looking for projects that allow me to continue expanding my knowledge in Java, React or both at the same time. </br>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-damianlujep-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/damianlujep/)
+[![Email](https://img.shields.io/badge/Email-damianlujep%40gmail.com-c0392b?style=flat&logo=gmail&logoColor=white)](mailto:damianlujep@gmail.com)
 
-- 🔭 Currently, I'm the project and database administrator of my first commercial project released: **Trattoria Amici v1.1.0**, an online ordering system with admin panel for restaurants.
-- 🍕 **Trattoria Amici v1.1.0** nowadays has processed more than 1500 orders and deliveries. You can visit the site online by clicking [HERE](https://www.trattoriaamici.pl)
-- 📫 How to contact me: damianlujep@gmail.com.
-- 🎮 Hobbies: Video games, football, coding, and travel
+---
 
-:mailbox: Reach me out!
+### What I build
 
-[![Mail Badge](https://img.shields.io/badge/-damianlujep-c0392b?style=flat&labelColor=c0392b&logo=gmail&logoColor=white)](mailto:damianlujep@gmail.com)
-[![Linkedin Badge](https://img.shields.io/badge/-damianlujep-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://linkedin.com/in/damianlujep/)
+Most of my work lives in private client repositories, so this profile is intentionally light. In short:
 
-### Technologies & Tools
+- **Data-heavy web applications** (CRM / CMS for clients): role-based access, TanStack Table + Query grids with server-side search and filtering, concurrent editing with optimistic locking and conflict handling
+- **Next.js backends-for-frontend on Node** in front of Spring Boot APIs: httpOnly-cookie auth, single-flight refresh-token rotation, typed clients generated from OpenAPI
+- **Java / Spring Boot services**: modular monoliths, Spring Security, JPA/Hibernate, Flyway, PostgreSQL, integration tests with Testcontainers
+- **Accessibility and performance**: WCAG implementation and Core Web Vitals work on public, high-traffic sites
 
-<!-- Backend -->
-[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)](#)
-[![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)](#)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=red)
-<!-- Frontend -->
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-[![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#)
-[![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-[![!SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)](#)
-<!-- Databases -->
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-<!-- IDEs -->
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VisualStudioCode-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-<!-- DevOps -->
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-<!-- Scrum -->
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-<!-- OS -->
-![Windows 10](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-<br />
+### Public work
 
-### Github Stats
+- **[e-IC2 — ebilet.intercity.pl](https://ebilet.intercity.pl/)** — Poland's national rail ticketing platform (front-end team; payments, multi-ticket orders, statutory WCAG accessibility)
+- **[CVR Real Estate — cvr.com.vn](https://cvr.com.vn)** — property search: split list/map view over Google Maps with marker clustering, a dozen synchronised filters, 25+ amenity facets and EN/VI localisation
+- **[fundacja.orange.pl](https://fundacja.orange.pl/)** — ongoing development and maintenance on B2B (Next.js, WCAG)
 
-![Ipenywis's github stats](https://github-readme-stats.vercel.app/api?username=damianlujep&count_private=true&theme=tokyonight&hide=contribs)
+### Own product — oil & gas engineering
 
+- **Hydraulic pump design tool** for the oil & gas industry, where my engineering degree meets my software work: a Spring Boot gateway (auth, persistence, orchestration) calling a stateless Python/FastAPI/SciPy calculation service, with a React front end. In active development; the early 2023 UI prototype is public: [Hydraulic_Pump_Design_React](https://github.com/damianlujep/Hydraulic_Pump_Design_React)
 
-### For Business Proposals
-- :paperclip: [My CV](#)
-- :email: damianlujep@gmail.com
+### Stack
 
-#### Profile Visits
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TanStack](https://img.shields.io/badge/TanStack_Query_%2F_Table-FF4154?style=flat&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest_%2B_RTL-C21325?style=flat&logo=jest&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat&logo=turborepo&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=damianlujep.damianlujep)
+### How I work
+
+AI-assisted every day (Claude Code, Copilot) in a spec-first workflow, keeping ownership of architecture and code-quality decisions. Comfortable working directly with clients and UX designers, from requirements to production.
+
+Happy to walk through architecture and code decisions in detail in an interview.
 
 <details>
-<summary>
-  More information about me
-</summary>
+<summary>More about me</summary>
 
+Originally from Ecuador 🇪🇨, living in Poland 🇵🇱 for over a decade. BSc in Oil & Gas Engineering (AGH Kraków), then 1,000+ hours of Java and React training before moving into software full time — which is why I still build tools for the oil & gas industry.
 
-Originally from Ecuador 🇪🇨, currently living permanently in Poland 🇵🇱 for more than 7 years.</br>
-Graduated as a Oil and Gas Engineer from AGH University of Technology, that helped me to start working on a web application for the Oil & Gas industry.</br>
-
-#### Languages:
-* 🇪🇸 Spanish (mother tongue)
-* 🇬🇧 English
-* 🇵🇱 Polish
-
-You can contact me in any of those languages.
+Languages: Spanish (native) · English · Polish — happy to talk in any of them.
 
 </details>
